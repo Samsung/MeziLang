@@ -130,7 +130,7 @@ public class TResolvedFunc extends AbsType implements AbsFuncType {
     } else if ((method_node.access & Opcodes.ACC_PROTECTED) != 0) {
       return Opcodes.ACC_PROTECTED;
     }
-    throw new CompileException("Invalid access priviledge");
+    throw new CompileException("Invalid access privilege");
   }
 
   @Override

@@ -127,7 +127,7 @@ public class CompileThread extends Thread {
     for (int i = 0; i < tu_names.length; i++) {
       try {
 
-        // resolving sub symbo
+        // resolving sub symbol
         LOG.debug("\n#\n# SubSymbolResolving");
         LOG.debug("...........................................................\n");
         visitor = new ASTSubSymbolResolvingVisitor(loader);
